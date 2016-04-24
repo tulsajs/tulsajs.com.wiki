@@ -2,7 +2,7 @@
 
 **Time**: *6:00pm - 8:00pm*
  
-**Where-Name**: *36 Degrees North*
+**Where-Name**: *[36 Degrees North](http://www.36degreesnorth.co/)*
 
 **Where-Place**: *36 East Cameron Street Tulsa, OK 74103*
 
