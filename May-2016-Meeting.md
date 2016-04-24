@@ -7,5 +7,4 @@
 **Where-Place**:
 
 **Topics**
-* Angular es6
-* React With Redux
+* Details Coming Soon
