@@ -4,7 +4,7 @@
  
 **Where-Name**: *Details Coming Soon*
 
-**Where-Place**: *Details Coming Soon*
+**Where-Place**:
 
 **Topics**
 * Angular es6
