@@ -1,4 +1,4 @@
-**When**: *Thursday, May 26, 2015*
+**When**: *Thursday, May 26, 2016*
 
 **Time**: *6:00pm - 8:00pm*
  
