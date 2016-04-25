@@ -1,4 +1,4 @@
-**When**: *Thursday, June 30, 2016*
+**When**: *Thursday, June 23, 2016*
 
 **Time**: *6:00pm - 8:00pm*
  
