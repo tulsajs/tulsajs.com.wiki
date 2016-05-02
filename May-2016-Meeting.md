@@ -8,7 +8,5 @@
 
 **Meetup**: *<a href="http://www.meetup.com/TulsaJS/events/230810090/" data-event="230810090" class="mu-rsvp-btn">MEETUP RSVP</a>*   
 
-**Meetup-id**: *230810090*
-
 **Topics**
 * Details Coming Soon
