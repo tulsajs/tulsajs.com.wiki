@@ -21,7 +21,7 @@
 
 **6:25pm - 6:55pm**
 * Scraping the web with NodeJS by [@nearbycoder](https://twitter.com/nearbycoder)
-  * Every wanted to build out your own api from just simple DOM lookups? This talk will discuss building out a simple API to scrap the Github Wiki to display certain info from the wiki page via a JSON API.
+  * Ever wanted to build out your own api from just simple DOM lookups? This talk will discuss building out a simple API to scrap the Github Wiki to display certain info from the wiki page via a JSON API.
 
 **6:55pm - 7:05pm**
 * Questions or feedback on first talk
