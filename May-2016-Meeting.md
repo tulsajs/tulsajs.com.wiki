@@ -10,3 +10,24 @@
 
 **Topics**
 * Scraping the Web with NodeJS < [@nearbycoder](https://twitter.com/nearbycoder)
+
+
+**More Details**
+
+6:00pm - 6:20pm Eat, mingle, announcements
+* Intro To TulsaJS
+* Sponsor Info
+* [File a GitHub issue to add your own announcement](https://github.com/tulsajs/tulsajs.com/issues)
+
+**6:25pm - 6:55pm**
+* Scraping the web with NodeJS by [@nearbycoder](https://twitter.com/nearbycoder)
+  * Every wanted to build out your own api from just simple DOM lookups? This talk will discuss building out a simple API to scrap the Github Wiki to display certain info from the wiki page via a JSON API.
+
+**6:55pm - 7:05pm**
+* Questions or feedback on first talk
+
+**7:10pm - 7:40pm**
+* Still looking for additional speakers. Contact [contact@tulsajs.com](mailto:contact@tulsajs.com) if you are interested.
+
+**7:40pm - 7:50pm**
+* Questions or feedback on second talk
