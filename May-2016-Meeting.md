@@ -14,7 +14,7 @@
 
 **More Details**
 
-6:00pm - 6:20pm Eat, mingle, announcements
+**6:00pm - 6:20pm Eat, mingle, announcements**
 * Intro To TulsaJS
 * Sponsor Info
 * [File a GitHub issue to add your own announcement](https://github.com/tulsajs/tulsajs.com/issues)
