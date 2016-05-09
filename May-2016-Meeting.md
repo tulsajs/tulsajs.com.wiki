@@ -9,4 +9,4 @@
 **Meetup**: *<a href="http://www.meetup.com/TulsaJS/events/230810090/" data-event="230810090" class="mu-rsvp-btn">MEETUP RSVP</a>*   
 
 **Topics**
-* Scraping the Web with NodeJS < @nearbycoder
+* Scraping the Web with NodeJS < [@nearbycoder](https://twitter.com/nearbycoder)
