@@ -10,7 +10,7 @@
 
 **Topics**
 * Scraping the Web with NodeJS < [@nearbycoder](https://twitter.com/nearbycoder)
-
+* Rethink Real-time < [@benjamin_js](https://twitter.com/benjamin_js)
 
 **More Details**
 
@@ -27,7 +27,8 @@
 * Questions or feedback on first talk
 
 **7:10pm - 7:40pm**
-* Still looking for additional speakers. Contact [contact@tulsajs.com](mailto:contact@tulsajs.com) if you are interested.
+* Rethink Real-time by [@benjamin_js](https://twitter.com/benjamin_js)
+  * Introduction to RethinkDB using Node.js for building out simpler real-time applications.
 
 **7:40pm - 7:50pm**
 * Questions or feedback on second talk
