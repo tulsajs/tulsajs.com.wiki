@@ -9,4 +9,25 @@
 **Meetup**: *<a href="http://www.meetup.com/TulsaJS/events/231595997/" data-event="231595997" class="mu-rsvp-btn">MEETUP RSVP</a>*   
 
 **Topics**
-* Details Coming Soon
+* Introduction To TypeScript: Next Level JavaScript Now [@ttowncompiled](https://twitter.com/ttowncompiled)
+* Coming Soon
+
+**More Details**
+
+**6:00pm - 6:20pm Eat, mingle, announcements**
+* Updates For TulsaJS
+* Sponsor Info
+* [File a GitHub issue to add your own announcement](https://github.com/tulsajs/tulsajs.com/issues)
+
+**6:25pm - 6:55pm**
+* Introduction To TypeScript: Next Level JavaScript Now by [@ttowncompiled](https://twitter.com/ttowncompiled)
+  * This talk will cover the core concepts, features, and tools provided by TypeScript and their team. This will include optional types, modern object oriented programming, transcompilation, and ES6/ES7 targeting.
+
+**6:55pm - 7:05pm**
+* Questions or feedback on first talk
+
+**7:10pm - 7:40pm**
+* Coming Soon
+
+**7:40pm - 7:50pm**
+* Questions or feedback on second talk
