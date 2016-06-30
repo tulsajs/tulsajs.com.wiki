@@ -9,7 +9,7 @@
 **Meetup**: *<a href="http://www.meetup.com/TulsaJS/events/232280966/" data-event="232280966" class="mu-rsvp-btn">MEETUP RSVP</a>*   
 
 **Topics**
-* JS tracking techniques[@groovecoder](https://twitter.com/groovecoder)
+* JS tracking techniques by [@groovecoder](https://twitter.com/groovecoder)
 * Principles of Responsive UX Design by Chris Wong Sick Hong
 
 **More Details**
