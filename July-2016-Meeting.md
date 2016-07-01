@@ -21,7 +21,7 @@
 
 **6:25pm - 6:55pm**
 * JS tracking techniques by [@groovecoder](https://twitter.com/groovecoder)
-  * coming soon
+  * There are over 5,000 online trackers that use cookies, fingerprinting, and probabilistic device matching to follow you across the web. Some methods are actively used for fraud, malware, and intrusive user tracking. Some are commonly used for legit purposes. We'll talk about how sites are able to follow users, tracking methods both fair and foul, and how Mozilla protects users from tracking.
 
 **6:55pm - 7:05pm**
 * Questions or feedback on first talk
