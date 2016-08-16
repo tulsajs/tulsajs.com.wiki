@@ -9,8 +9,8 @@
 **Meetup**: *<a href="http://www.meetup.com/TulsaJS/events/233284694/" data-event="233284694" class="mu-rsvp-btn">MEETUP RSVP</a>*   
 
 **Topics**
+* ES6 and ES7 Features You Should Be Using by @nearbycoder
 * Coming Soon
-
 **More Details**
 
 **6:00pm - 6:20pm Eat, mingle, announcements**
@@ -19,8 +19,17 @@
 * [File a GitHub issue to add your own announcement](https://github.com/tulsajs/tulsajs.com/issues)
 
 **6:25pm - 6:55pm**
-* Coming Soon
+* ES6 and ES7 Features You Should Be Using by @nearbycoder
+  * Haven't made the jump over to a ES6 or ES7 yet? In this talk we will cover the basics that you should be using today that does not only make your code more easy to read but also allows you to get rid of those script tags all over your index.html.  
 
+  * Some features include:
+    * Constants
+    * Block-Scoped Variables
+    * Arrow Functions
+    * Default Parameter Values
+    * Generators
+    * and much more...
+ 
 **6:55pm - 7:05pm**
 * Questions or feedback on first talk
 
