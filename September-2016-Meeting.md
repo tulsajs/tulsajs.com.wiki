@@ -13,7 +13,6 @@
 * Coming Soon
 
 **More Details**
-
 **6:00pm - 6:20pm Eat, mingle, announcements**
 * Updates For TulsaJS
 * Sponsor Info
