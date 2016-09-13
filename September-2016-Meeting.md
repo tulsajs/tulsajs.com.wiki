@@ -9,6 +9,7 @@
 **Meetup**: *<a href="http://www.meetup.com/TulsaJS/events/234073238/" data-event="234073238" class="mu-rsvp-btn">MEETUP RSVP</a>*   
 
 **Topics**
+* JavaScript Event Handling - Chris Wong Sick Hong
 * Coming Soon
 
 **More Details**
@@ -19,11 +20,12 @@
 * [File a GitHub issue to add your own announcement](https://github.com/tulsajs/tulsajs.com/issues)
 
 **6:25pm - 6:55pm**
-* Coming Soon
+* JavaScript Event Handling
+  * We'll briefly discuss the basics of JavaScript event handling, and then start building a drag-and-drop interface in Vanilla JS (no pressure).
  
 **6:55pm - 7:05pm**
 * Questions or feedback on first talk
-
+  
 **7:10pm - 7:40pm**
 * Coming Soon
 
