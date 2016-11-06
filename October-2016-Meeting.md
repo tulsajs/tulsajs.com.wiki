@@ -20,6 +20,7 @@
 
 **6:25pm - 7:40pm**
 * React Workshop
- 
+  * [React Workshop Youtube Playlist](https://www.youtube.com/playlist?list=PLHZO8KnlmHpltDi2MAJ4ZYxu9v2CzKXmG)  
+
 **7:40pm - 7:50pm**
 * Questions or feedback on second talk
