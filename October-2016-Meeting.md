@@ -9,7 +9,7 @@
 **Meetup**: *<a href="http://www.meetup.com/TulsaJS/events/234811994/" data-event="234811994" class="mu-rsvp-btn">MEETUP RSVP</a>*   
 
 **Topics**
-* Coming Soon
+* React Workshop
 
 **More Details**
 
@@ -18,14 +18,8 @@
 * Sponsor Info
 * [File a GitHub issue to add your own announcement](https://github.com/tulsajs/tulsajs.com/issues)
 
-**6:25pm - 6:55pm**
-* Coming Soon
+**6:25pm - 7:40pm**
+* React Workshop
  
-**6:55pm - 7:05pm**
-* Questions or feedback on first talk
-  
-**7:10pm - 7:40pm**
-* Coming Soon
-
 **7:40pm - 7:50pm**
 * Questions or feedback on second talk
