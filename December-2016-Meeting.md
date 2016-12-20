@@ -9,7 +9,7 @@
 **Meetup**: *<a href="http://www.meetup.com/TulsaJS/events/235989547/" data-event="235989547" class="mu-rsvp-btn">MEETUP RSVP</a>*   
 
 **Topics**
-* Coming Soon
+* Debugging in Javascript
 
 **More Details**
 
@@ -19,7 +19,7 @@
 * [File a GitHub issue to add your own announcement](https://github.com/tulsajs/tulsajs.com/issues)
 
 **6:25pm - 7:40pm**
-* Coming Soon 
+* Debugging in Javascript
 
 **7:40pm - 7:50pm**
 * Questions or feedback on second talk
