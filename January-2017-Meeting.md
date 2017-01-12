@@ -22,4 +22,4 @@
 * Coming Soon
 
 **7:40pm - 7:50pm**
-* Questions or feedback on second talk
+* Questions or feedback on talk
