@@ -20,7 +20,7 @@
 
 **6:25pm - 7:40pm**
 * Getting Started with Git by [@wassimk](https://twitter.com/wassimk)
-  * 
+  * Git is a tool that every developer needs to eventually master. It doesn’t take much to have enough mastery to work alone but working on a team requires some finesse. Let’s go through beginner to intermediate Git usage together. We’ll talk about commit messages, branches, rebasing, squashing, pull requests and more.
 
 **7:40pm - 7:50pm**
 * Questions or feedback on talk
