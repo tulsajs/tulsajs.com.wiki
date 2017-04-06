@@ -1,4 +1,4 @@
-**When**: *Thursday, January 26, 2017*
+**When**: *Thursday, April 20, 2017*
 
 **Time**: *6:00pm - 8:00pm*
  
