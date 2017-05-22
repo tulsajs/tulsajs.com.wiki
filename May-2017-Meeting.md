@@ -9,7 +9,7 @@
 **Meetup**: *<a href="https://www.meetup.com/TulsaJS/events/240181525/" data-event="240181525" class="mu-rsvp-btn">MEETUP RSVP</a>*   
 
 **Topics**
-* Destructuring | Await with John Dungan
+* Destructuring with John Dungan
 
 **More Details**
 
