@@ -6,7 +6,7 @@
 
 **Where-Place**: *[36 East Cameron St.](http://www.openstreetmap.org/#map=18/36.15926/-95.99457) [Parking](https://scontent.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/12494754_10103358998786469_6762310544649270840_n.jpg?oh=6b6d01141d5ff06cd37537728e0b0111&oe=5742B3B0)* 
 
-**Meetup**: *<a href="https://www.meetup.com/TulsaJS/events/240181525/" data-event="240181525" class="mu-rsvp-btn">MEETUP RSVP</a>*   
+**Meetup**: *<a href="https://www.meetup.com/TulsaJS/events/240551144/" data-event="240551144" class="mu-rsvp-btn">MEETUP RSVP</a>*   
 
 **Topics**
 * JavaScript Objects with Chris Wong Sick Hong
