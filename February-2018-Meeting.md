@@ -1,4 +1,4 @@
-**When**: *Thursday, January 25, 2018*
+**When**: *Thursday, February 22, 2018*
 
 **Time**: *6:00pm - 8:00pm*
  
