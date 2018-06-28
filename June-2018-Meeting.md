@@ -19,7 +19,7 @@
 * [File a GitHub issue to add your own announcement](https://github.com/tulsajs/tulsajs.com/issues)
 
 **6:25pm - 7:40pm**
-* Vue.js
+* Vue.js https://github.com/tulsajs/learn-vue
 
 This month we will be taking a beginners look at Vue.js. A popular framework that is used in the Single Page Application world of Javascript.
 
