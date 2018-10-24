@@ -1,4 +1,4 @@
-**When**: *Thursday, September 27, 2018*
+**When**: *Thursday, October 25, 2018*
 
 **Time**: *6:00pm - 8:00pm*
  
